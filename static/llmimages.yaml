@@ -23,7 +23,33 @@
       - protocol: tcp
         container_port: 11434
 ## vLLM
-- image: registry.cn-beijing.aliyuncs.com/cloudpods/vllm-opanai:v0.23.0
+- image: registry.cn-beijing.aliyuncs.com/cloudpods/vllm-openai:v0.32.0
+  description: vLLM v0.32.0
+  llm_type: vllm
+  sku:
+    generate_name: vllm-8c8g
+    cpu: 8
+    memory: 8192
+    volume_size_mb: 4096
+    bandwidth: 1000
+    port_mappings:
+      - protocol: tcp
+        container_port: 8000
+- image: registry.cn-beijing.aliyuncs.com/cloudpods/vllm-omni:v0.34.0
+  description: vLLM-Omni v0.34.0
+  llm_type: vllm
+  capabilities:
+    - omni
+  sku:
+    generate_name: vllm-omni-8c8g
+    cpu: 8
+    memory: 8192
+    volume_size_mb: 4096
+    bandwidth: 1000
+    port_mappings:
+      - protocol: tcp
+        container_port: 8000
+- image: registry.cn-beijing.aliyuncs.com/cloudpods/vllm-openai:v0.23.0
   description: vLLM v0.23.0
   llm_type: vllm
   sku:
