@@ -1,5 +1,5 @@
 Follow the steps below to reinstall:
 
-1. Execute `kubeadm reset -f` to delete the Kubernetes cluster.
+1. Refer to the [uninstallation documentation](../operations/platform-issues/uninstallation#ocboot) to clean up the environment.
 
-2. Run the `run.py` script of ocboot again.
+2. Run the `ocboot.sh run.py` script of ocboot again.
